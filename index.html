@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Film-Juicer</title>
+<meta name="description" content="Film-Juicer models photographic film inside DaVinci Resolve: how a stock responds to light, how it develops, and how it is printed and scanned.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page">
+<header class="site-head">
+<a class="site-home" href="index.html" aria-label="Film-Juicer home">
+<span class="site-mark" aria-hidden="true">FJ</span>
+<span class="site-word" aria-hidden="true">Film-Juicer</span>
+</a>
+<nav class="site-nav" aria-label="Primary navigation">
+<a class="site-nav-link" href="manual/index.html">Manual</a>
+<a class="site-nav-link" href="stocks/index.html">Stocks</a>
+<a class="site-nav-link" href="releases/index.html">Releases</a>
+<a class="site-source" href="https://github.com/oldandangry/Film-Juicer" aria-label="Source code on GitHub"><svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 1 1 7l5 6M14 1l5 6-5 6M11.5 1 8.5 13"/></svg></a>
+</nav>
+<a class="site-download" href="index.html#download" aria-label="Download"><span class="site-download-text">Download</span><svg width="14" height="16" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 1v12M3 8l5 5 5-5M1 17h14"/></svg></a>
+</header>
+<main id="main">
+<section class="landing-mosaic landing-hero" aria-labelledby="page-title">
+<div class="landing-lead">
+<p class="kicker"><span class="marker" aria-hidden="true"></span>OpenFX plug-in for DaVinci Resolve</p>
+<h1 class="landing-title" id="page-title"><span class="line">Exposed, <span class="accent">developed,</span></span> <span class="line">printed, scanned.</span></h1>
+<p class="lede">Film-Juicer models photographic film inside DaVinci Resolve: how a stock responds to light, how it develops, and how it is printed and scanned.</p>
+<div class="ruler" aria-hidden="true"><span>380 nm</span><span class="ruler-scale" style="--sample-step: 1.25%"></span><span>780 nm</span></div>
+<figure class="comparison" aria-labelledby="comparison-caption" data-comparison>
+<div class="comparison-frame on-dark">
+<img class="comparison-before" src="renders/hero/comparison-before.jpg" width="2048" height="1152" alt="" decoding="async">
+<img class="comparison-after" data-comparison-after src="renders/hero/comparison-after.jpg" width="2048" height="1152" alt="" decoding="async">
+<div class="comparison-divider" aria-hidden="true" data-comparison-divider></div>
+<input class="comparison-range" type="range" min="0" max="100" step="1" value="50" aria-label="Before and after divider" aria-valuetext="50% before, 50% after" data-comparison-range hidden>
+<span class="comparison-handle" aria-hidden="true" data-comparison-handle hidden><svg width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 1 1 6l5 5M16 1l5 5-5 5"/></svg></span>
+<p class="frame-tag frame-tag-start">Before</p>
+<p class="frame-tag frame-tag-end">After / Film-Juicer</p>
+</div>
+<dl class="register-strip on-dark">
+<div><dt>Release</dt><dd>v1.1.1 · Windows · x86-64 Linux</dd></div>
+<div><dt>Host</dt><dd>DaVinci Resolve · OpenFX plug-in</dd></div>
+<div><dt>Renderer</dt><dd>NVIDIA CUDA · Turing or newer</dd></div>
+</dl>
+<figcaption id="comparison-caption">Before: the frame converted for display with Resolve’s Color Space Transform. After: Kodak Portra 800, pulled one stop and printed onto Kodak Vision 2383, in Film-Juicer 2.0.0.<span data-comparison-hint hidden> Drag the divider, or focus it and use the arrow keys.</span></figcaption>
+</figure>
+</div>
+
+<div class="landing-modules">
+<section class="module landing-module" id="download" aria-labelledby="download-title">
+<div class="module-head">
+<h2 class="module-title" id="download-title"><span class="marker" aria-hidden="true"></span>Download</h2>
+<p class="module-meta">v1.1.1</p>
+</div>
+<ul class="download-list">
+<li><a class="download-row" href="https://github.com/oldandangry/Film-Juicer/releases/download/v1.1.1/Juicer-Setup-1.1.1.exe"><span class="download-text"><span class="download-platform">Windows 10/11 x64</span><span class="download-file">Installer · .exe</span></span><svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 1v12M3 8l5 5 5-5M1 17h14"/></svg></a></li>
+<li><a class="download-row" href="https://github.com/oldandangry/Film-Juicer/releases/download/v1.1.1/juicer-Linux-v1.1.1-x86-64.tar.gz"><span class="download-text"><span class="download-platform">x86-64 Linux</span><span class="download-file">OFX bundle · .tar.gz · glibc 2.38+</span></span><svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 1v12M3 8l5 5 5-5M1 17h14"/></svg></a></li>
+</ul>
+<p class="module-note">Needs an NVIDIA Turing GPU (GeForce GTX 16 or RTX 20 series) or newer, and a driver that supports CUDA 13.2.</p>
+<a class="more-link" href="releases/index.html#v1.1.1">Release notes</a>
+</section>
+
+<section class="module landing-module" aria-labelledby="foundation-title">
+<h2 class="module-title" id="foundation-title"><span class="marker" aria-hidden="true"></span>Foundation</h2>
+<p class="foundation-claim">Built on spektrafilm.</p>
+<p class="module-text"><a href="https://github.com/andreavolpato">Andrea Volpato</a>’s photographic model, profile data and reference implementation are the foundation of this plug-in. Film-Juicer would not exist without that work.</p>
+<a class="more-link" href="https://github.com/andreavolpato/spektrafilm">Support spektrafilm</a>
+<p class="module-foot">Software GPL-3.0-only. Profiles, LUTs and their derivatives CC BY-SA 4.0.</p>
+</section>
+
+<section class="module landing-module" aria-labelledby="scenes-title">
+<div class="module-head module-head-stack">
+<h2 class="module-title" id="scenes-title"><span class="marker" aria-hidden="true"></span>Reference scenes</h2>
+<p class="module-sub">The same four frames, rendered through every stock.</p>
+</div>
+<p class="scenes-note">Kodak Portra 400 printed onto Kodak Professional Portra Endura in Film-Juicer 2.0.0, with all other settings at their defaults.</p>
+<ul class="scene-grid"><li><figure class="scene"><img src="renders/scenes/kodak_portra_400/01-skin.jpg" width="960" height="639" alt="" loading="lazy" decoding="async"><figcaption>Scene 01 · Skin</figcaption></figure></li><li><figure class="scene"><img src="renders/scenes/kodak_portra_400/02-foliage.jpg" width="960" height="639" alt="" loading="lazy" decoding="async"><figcaption>Scene 02 · Foliage</figcaption></figure></li><li><figure class="scene"><img src="renders/scenes/kodak_portra_400/03-saturated-light.jpg" width="960" height="632" alt="" loading="lazy" decoding="async"><figcaption>Scene 03 · Saturated light</figcaption></figure></li><li><figure class="scene"><img src="renders/scenes/kodak_portra_400/04-highlights.jpg" width="960" height="639" alt="" loading="lazy" decoding="async"><figcaption>Scene 04 · Highlights</figcaption></figure></li></ul>
+<a class="more-link" href="stocks/index.html">Compare all 28 stocks</a>
+</section>
+</div>
+</section>
+
+<section class="chain" aria-labelledby="chain-title">
+<div class="section-head">
+<div>
+<h2 class="section-title" id="chain-title"><span class="marker" aria-hidden="true"></span>The process</h2>
+<p class="section-sub">How a frame moves through Film-Juicer.</p>
+</div>
+</div>
+<p class="chain-lede">Each stage works on the result of the one before. Change the exposure, and the development, the print and the scan all respond to it.</p>
+<div class="chain-card">
+<ol class="chain-frame">
+<li><img src="renders/process/negative.jpg" width="1456" height="819" alt="" loading="lazy" decoding="async"><span>Negative</span></li>
+<li><img src="renders/process/print.jpg" width="1456" height="819" alt="" loading="lazy" decoding="async"><span>Finished print</span></li>
+</ol>
+<ol class="chain-stages">
+<li class="stage"><span class="stage-number" aria-hidden="true">01</span><h3 class="stage-title">Capture</h3><p class="stage-sub">Light reaches the film</p><ul class="stage-steps"><li>RGB converted to a spectrum of light</li><li>Each stock’s own sensitivity to colour</li><li>Camera diffusion, scatter and halation</li></ul></li>
+<li class="stage"><span class="stage-number" aria-hidden="true">02</span><h3 class="stage-title">Develop</h3><p class="stage-sub">Exposure becomes dye</p><ul class="stage-steps"><li>Each stock’s characteristic curves</li><li>Interaction between the colour layers</li><li>Grain, film dust and scratches</li></ul></li>
+<li class="stage"><span class="stage-number" aria-hidden="true">03</span><h3 class="stage-title">Print</h3><p class="stage-sub">The enlarger exposes the print</p><ul class="stage-steps"><li>Colour balance with Y, M and C filters</li><li>Print exposure, preflash and diffusion</li><li>Photographic papers and print films</li></ul></li>
+<li class="stage"><span class="stage-number" aria-hidden="true">04</span><h3 class="stage-title">Scan</h3><p class="stage-sub">The result returns to RGB</p><ul class="stage-steps"><li>Colour under the right viewing light</li><li>Black and white correction, glare</li><li>Softness and sharpening</li></ul></li>
+</ol>
+</div>
+<p class="chain-credit">Kodak Portra 400 printed onto Kodak Professional Endura Premier in Film-Juicer 2.0.0.</p>
+<a class="more-link" href="manual/process.html">Read the process</a>
+</section>
+
+<div class="landing-mosaic">
+<section class="records" aria-labelledby="records-title">
+<div class="section-head">
+<h2 class="section-title" id="records-title"><span class="marker" aria-hidden="true"></span>Stocks</h2>
+<p class="section-meta">20 films / 8 print materials</p>
+</div>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="records-title">
+<table class="records-table">
+<caption class="visually-hidden">A selection of stocks. The Stocks page lists all 28.</caption>
+<thead><tr><th scope="col">Stock</th><th scope="col">Material</th><th scope="col">Use</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="stocks/kodak_portra_400.html">Kodak Portra 400</a></th><td>Negative</td><td>Stills</td></tr>
+<tr><th scope="row"><a href="stocks/kodak_verita_200d.html">Kodak Verita 200D</a></th><td>Negative</td><td>Motion picture</td></tr>
+<tr><th scope="row"><a href="stocks/fujifilm_provia_100f.html">Fujifilm Provia 100F</a></th><td>Reversal</td><td>Stills</td></tr>
+<tr><th scope="row"><a href="stocks/kodak_portra_endura.html">Kodak Professional Portra Endura</a></th><td>Print</td><td>Stills</td></tr>
+<tr><th scope="row"><a href="stocks/kodak_2383.html">Kodak Vision 2383</a></th><td>Print</td><td>Motion picture</td></tr>
+</tbody>
+</table>
+</div>
+<a class="more-link" href="stocks/index.html">All 28 stocks</a>
+</section>
+
+<section class="notes" id="notes" aria-labelledby="notes-title">
+<div class="section-head">
+<h2 class="section-title" id="notes-title"><span class="marker" aria-hidden="true"></span>Release notes</h2>
+</div>
+<ol class="release-cards">
+<li class="release-card"><p class="release-card-meta">v1.1.1 · Maintenance</p><h3 class="release-card-title"><a href="releases/index.html#v1.1.1">Scanner fixes</a></h3><p class="release-card-summary">A small maintenance release, with no broad rendering changes from v1.1.0.</p></li>
+<li class="release-card"><p class="release-card-meta">v1.1.0 · Rendering change</p><h3 class="release-card-title"><a href="releases/index.html#v1.1.0">New film and print profiles</a></h3><p class="release-card-summary">A major rendering update: new film and print profiles, a new DIR coupler model, more choice in spectral upsampling, and gamut compression. Existing grades can look different, so check them before you replace v1.0.1 in production work.</p></li>
+<li class="release-card"><p class="release-card-meta">v1.0.1 · Feature</p><h3 class="release-card-title"><a href="releases/index.html#v1.0.1">Linux build</a></h3><p class="release-card-summary">Film-Juicer is now available for Linux.</p></li>
+</ol>
+<a class="more-link" href="releases/index.html">All release notes</a>
+</section>
+</div>
+<script src="assets/js/site.js" defer></script>
+</main>
+<footer class="site-foot">
+<p>Film-Juicer / An <a href="https://atq-graphics.com/">ATQ-Graphics</a> project</p>
+<p>GPL-3.0-only · Profiles CC BY-SA 4.0</p>
+</footer>
+</div>
+</body>
+</html>
